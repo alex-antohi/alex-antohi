@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · Angular, TypeScript, C#/.NET, React · Bucharest, Romania · open to remote
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandru_Antohi-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandru-antohi-3bb8a51a2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandru_Antohi-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-antohi)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
